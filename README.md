@@ -17,5 +17,11 @@ Primeira versão funcional, estática e sem dependências de execução. Abra `i
 
 Esta versão usa HTML/CSS/JS para facilitar a revisão local sem instalação; uma migração para uma stack de componentes pode ocorrer na próxima fase, caso necessária. Não há backend ou envio de mensagens.
 
-## Revisão pública
-As fotos reais e o certificado permanecem no pacote local até a validação de divulgação. O repositório usa marcadores visuais temporários. Hospedagem ainda não configurada.
+## Publicação — GitHub Pages
+Em Settings > Pages, escolha Deploy from a branch, main, /(root) e Save. O site é estático e não precisa de build.
+
+## Fotografias
+A divulgação das fotos foi autorizada pela proprietária. Os arquivos WebP otimizados precisam ser enviados à pasta `assets/` com seus nomes originais. Enquanto não forem enviados, o layout apresenta um marcador temporário. O certificado é exibido somente quando o arquivo estiver disponível.
+
+## Versão 0.2
+Links de demonstrações e repositórios, ajustes de responsividade, visualização do certificado e preparação para Pages.
