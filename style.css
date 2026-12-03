@@ -95,3 +95,35 @@
 
 /* Hero portrait: tighter original-photo framing, excluding the tiled wall. */
 .hero-art .portrait img{transform:scale(1.22);transform-origin:0% 25%;object-position:top left}
+
+
+/* Experiences: consistent card rows and independently constrained photo frames. */
+#vivencias .milestone-feature{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);align-items:stretch;gap:0;overflow:hidden}
+#vivencias .milestone-feature>.photo-open{position:relative;width:100%;min-width:0;min-height:0;aspect-ratio:1200/975;align-self:stretch;overflow:hidden}
+#vivencias .milestone-feature>.photo-open img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
+#vivencias .milestone-copy{min-width:0;padding:clamp(24px,3.3vw,44px);overflow-wrap:break-word;justify-content:center}
+#vivencias .milestone-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch;grid-auto-rows:auto}
+#vivencias .milestone-card{min-width:0;display:flex;flex-direction:column;align-self:stretch;overflow:hidden}
+#vivencias .milestone-card>.photo-open{position:relative;flex:0 0 auto;display:block;width:100%;height:auto;min-height:0;aspect-ratio:4/5;padding:0;overflow:hidden;background:#eee7de}
+#vivencias .milestone-card>.photo-open img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;border-radius:0;transform:none}
+#vivencias .milestone-card>.photo-open[href*="meninas"] img{object-position:center 55%}
+#vivencias .milestone-card>div{flex:1;min-width:0;padding:22px;display:flex;flex-direction:column;align-items:flex-start;overflow-wrap:break-word}
+#vivencias .milestone-card h3{line-height:1.2}
+#vivencias .team-card{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);align-items:stretch}
+#vivencias .team-card>.photo-open{aspect-ratio:1200/781}
+#vivencias .team-card>div{justify-content:center;padding:clamp(24px,3.5vw,44px)}
+#vivencias .photo-expand{z-index:2}
+@media(max-width:900px){
+  #vivencias .milestone-feature{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  #vivencias .milestone-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #vivencias .milestone-grid>.milestone-card:nth-child(3){grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  #vivencias .milestone-grid>.milestone-card:nth-child(3)>.photo-open{aspect-ratio:864/946}
+  #vivencias .milestone-grid>.milestone-card:nth-child(3)>div{justify-content:center}
+}
+@media(max-width:640px){
+  #vivencias .milestone-feature,#vivencias .milestone-grid,#vivencias .team-card,#vivencias .milestone-grid>.milestone-card:nth-child(3){grid-template-columns:minmax(0,1fr)}
+  #vivencias .milestone-grid>.milestone-card:nth-child(3){display:flex;grid-column:auto}
+  #vivencias .milestone-grid>.milestone-card:nth-child(3)>.photo-open{aspect-ratio:4/5}
+  #vivencias .team-card{grid-column:auto}
+  #vivencias .milestone-copy,#vivencias .milestone-card>div,#vivencias .team-card>div{padding:22px}
+}
