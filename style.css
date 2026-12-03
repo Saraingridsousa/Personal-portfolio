@@ -10,3 +10,58 @@
 .project-preview{padding:12px 12px 0;background:#f0e9e2}.preview-window{padding:8px 11px}.preview-content{aspect-ratio:16/10;background:#f7f4ef}.preview-content img{object-fit:contain;object-position:center top}.project-preview:hover img{transform:scale(1.015)}.project-info{align-items:flex-start;gap:16px;padding:23px}.project-links{align-items:flex-end}.featured-project{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);align-items:stretch;background:#fffdfa}.featured-project .project-preview{padding:18px;border-right:1px solid var(--line);display:flex;flex-direction:column}.featured-project .preview-content{aspect-ratio:auto;min-height:330px;flex:1;border-bottom:1px solid var(--line);border-radius:0 0 10px 10px;background:#e8edf4}.featured-project .preview-content img{object-fit:contain;object-position:center}.featured-project .project-info{flex-direction:column;justify-content:center;align-items:flex-start;padding:clamp(24px,4vw,48px)}.featured-project h3{font-size:clamp(2rem,3.5vw,3.2rem);margin:12px 0 18px}.featured-project .project-info p:not(.meta){font-size:1.06rem;line-height:1.7}.featured-project .project-links{flex-direction:row;align-items:center;margin-top:10px}.featured-project .demo-link{padding:13px 18px;font-size:.9rem}.featured-project .arrow{width:40px;height:40px}.journey{background:#f1eae2;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.career-list{display:grid;gap:14px;max-width:1050px;margin:0 auto}.career-entry{position:relative;display:grid;grid-template-columns:70px minmax(0,1fr);gap:22px;align-items:start;background:var(--white);border:1px solid var(--line);border-radius:20px;padding:24px 28px;transition:border-color .2s,transform .2s}.career-entry:hover{border-color:#c8abb9;transform:translateY(-2px)}.career-mark{display:grid;place-items:center;width:64px;height:64px;border-radius:16px;background:#f0e0e5;color:var(--wine);font-size:1.05rem;letter-spacing:-.03em;font-weight:800}.career-content{position:relative;min-width:0}.career-date{font-size:.78rem;color:var(--wine);font-weight:750;margin-bottom:7px;letter-spacing:.04em}.career-content h3{font-size:clamp(1.3rem,2.4vw,1.8rem);letter-spacing:-.04em;margin-bottom:5px}.career-role{color:var(--ink);font-size:.92rem;font-weight:650}.career-description{font-size:.94rem;color:var(--muted);max-width:720px;margin-top:10px}.career-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}.career-tags span{font-size:.76rem;font-weight:650;color:var(--wine);padding:4px 10px;border-radius:20px;background:#f3e9ec}.milestone-feature{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch;overflow:hidden;border:1px solid var(--line);border-radius:24px;background:#f0e7de;margin-bottom:22px}.photo-open{display:block;position:relative;overflow:hidden;background:#e9e0d8}.photo-open img{width:100%;height:100%;object-fit:contain;display:block;transition:transform .3s}.photo-open:hover img{transform:scale(1.025)}.photo-expand{position:absolute;right:12px;bottom:12px;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--white);color:var(--wine);font-weight:700;box-shadow:0 2px 9px #27232922}.milestone-feature .photo-open{min-height:340px;aspect-ratio:1.18;background:#e1d6cb}.milestone-copy{padding:clamp(24px,4vw,48px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start}.milestone-copy h3{font-size:clamp(1.8rem,3.1vw,2.9rem);margin:4px 0 16px}.milestone-copy p:not(.kicker){color:var(--muted)}.milestone-label{margin-top:20px;color:var(--wine);font-weight:650;font-size:.85rem}.milestone-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.milestone-card{border:1px solid var(--line);border-radius:20px;overflow:hidden;background:var(--white)}.milestone-card .photo-open{height:clamp(240px,30vw,350px);padding:10px;background:#eee7de}.milestone-card .photo-open img{border-radius:10px}.milestone-card>div{padding:22px}.milestone-card h3{font-size:1.4rem;margin-bottom:9px}.milestone-card p:not(.kicker){font-size:.92rem;color:var(--muted)}.milestone-card .kicker{margin-bottom:9px}.team-card .photo-open img{object-fit:contain}.medal-photo img{object-fit:contain;max-height:510px;background:#e2d8cc;border:10px solid #f7f2eb}.about-art img{border-radius:26px;object-fit:cover;object-position:center 20%;box-shadow:9px 9px 0 var(--rose)}.about-art span{bottom:15px;left:-7px;transform:rotate(-3deg)}.hero-art .portrait{border-radius:36px;aspect-ratio:4/4.5;box-shadow:9px 9px 0 var(--rose)}.hero-art .orbit{border-radius:42px;transform:rotate(-3deg)}.hero-art .star{font-size:4rem}.hero-art .sticker{padding:10px 18px;bottom:55px;transform:rotate(-4deg)}
 @media(max-width:760px){.featured-project{grid-template-columns:1fr}.featured-project .project-preview{border-right:0;border-bottom:1px solid var(--line);padding:12px}.featured-project .preview-content{min-height:0;aspect-ratio:1/1}.featured-project .project-info{padding:22px}.career-entry{grid-template-columns:44px minmax(0,1fr);gap:13px;padding:18px 14px}.career-mark{height:43px;width:43px;font-size:.8rem;border-radius:12px}.milestone-feature{grid-template-columns:1fr}.milestone-feature .photo-open{min-height:0;aspect-ratio:1/1}.milestone-grid{grid-template-columns:1fr}.milestone-card .photo-open{height:290px}.milestone-copy{padding:25px}.milestone-card>div{padding:20px}.hero-art .portrait{aspect-ratio:4/4.5}.hero-art .star{font-size:3.6rem}}
 @media(prefers-reduced-motion:reduce){.photo-open:hover img,.project-preview:hover img,.career-entry:hover{transform:none}}
+
+
+/* Portfolio polish: continuous ribbon, responsive image composition and service journey */
+.ribbon{overflow:hidden;padding:15px 0}
+.ribbon-inner{display:block;width:100%;overflow:hidden}
+.ribbon-track{display:flex;width:max-content;animation:ribbon-flow 26s linear infinite;will-change:transform}
+.ribbon-group{display:flex;align-items:center;justify-content:space-around;gap:clamp(24px,4vw,70px);padding-inline:clamp(24px,4vw,70px);min-width:100vw;flex:none;white-space:nowrap}
+.ribbon-group span{font-size:clamp(1rem,1.8vw,1.25rem);font-weight:700}
+@keyframes ribbon-flow{to{transform:translateX(-50%)}}
+.ribbon:hover .ribbon-track,.ribbon:focus-within .ribbon-track{animation-play-state:paused}
+.hero h1{font-size:clamp(3rem,6.1vw,6rem)}
+/* Screenshots are previews, not full-page reproductions. */
+.preview-content{aspect-ratio:16/9}
+.preview-content img,.featured-project .preview-content img{object-fit:cover;object-position:center top}
+.featured-project .preview-content{aspect-ratio:16/10;min-height:0;flex:1}
+.project[data-category="dados"] .preview-content img{object-position:50% 12%}
+.featured-project .preview-content img{object-position:50% 24%}
+/* Preserve faces and the context of portrait-oriented photos. */
+.hero-art .portrait{aspect-ratio:864/790}
+.portrait img{object-position:50% 50%}
+.about-art img{aspect-ratio:1035/1536;object-position:center}
+.milestone-feature{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}
+.milestone-feature .photo-open{aspect-ratio:1120/1331;min-height:0;align-self:center}
+.milestone-feature .photo-open img{object-fit:cover;object-position:center}
+.milestone-card .photo-open{height:auto;aspect-ratio:4/4.5;padding:0;background:#eee7de}
+.milestone-card .photo-open img{border-radius:0;object-fit:cover;object-position:50% 42%}
+.milestone-card .photo-open[href*="devops"] img{object-position:50% 65%}
+.milestone-card .photo-open[href*="meninas"] img{object-position:50% 75%}
+.milestone-card .photo-open[href*="code-leadership"] img{object-position:50% 50%}
+.team-card .photo-open img{object-fit:contain;background:#e5dcd4}
+.photo-open:hover img{transform:none}
+.medal-photo img{width:100%;height:auto;max-height:none;object-fit:contain;border:0;background:transparent}
+.achievement-grid .medal-photo{width:min(100%,400px);justify-self:center}
+/* Services: subtle depth and expressive icons, without heavy effects. */
+.service-grid article{position:relative;overflow:hidden;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+.service-grid article::before{content:"";position:absolute;top:0;left:0;width:100%;height:3px;background:var(--wine);transform:scaleX(0);transform-origin:left;transition:transform .28s ease}
+.service-icon{display:grid;place-items:center;width:60px;height:60px;background:#f1e2e6;border-radius:17px;font-size:2rem;transition:transform .25s ease,background .25s ease,color .25s ease}
+.service-grid article:focus-within{border-color:var(--wine);box-shadow:0 10px 26px #702d4614}
+.service-grid article:focus-within::before{transform:scaleX(1)}
+@media(hover:hover){.service-grid article:hover{transform:translateY(-5px);box-shadow:0 14px 28px #702d4614;border-color:#c8abb9}.service-grid article:hover::before{transform:scaleX(1)}.service-grid article:hover .service-icon{transform:rotate(-7deg) scale(1.07);background:var(--wine);color:var(--paper)}}
+/* Client experience — six meaningful stages */
+.process{display:block;margin-top:58px;padding-top:40px}
+.process>.process-heading{display:block;max-width:760px;color:var(--ink);font-weight:400;font-size:1rem}
+.process-heading h3{font-size:clamp(1.75rem,3vw,2.75rem);margin:0 0 14px}
+.process-heading>p:last-child{color:var(--muted)}
+.process-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;list-style:none;padding:0;margin:26px 0 0;counter-reset:none}
+.process-steps li{display:flex;gap:14px;padding:23px 20px;border:1px solid #dfc8d0;border-radius:18px;background:var(--paper);min-width:0}
+.process-number{display:grid;place-items:center;flex:none;width:35px;height:35px;border-radius:50%;background:var(--rose);color:var(--wine);font-weight:800;font-size:.78rem}
+.process-steps h4{font-size:1rem;line-height:1.3;margin:4px 0 8px;letter-spacing:-.02em}
+.process-steps p{font-size:.87rem;color:var(--muted);line-height:1.6;margin:0}
+.career-mark{background:#fff; border:1px solid var(--line);padding:7px;overflow:hidden}
+.career-mark img{width:100%;height:100%;object-fit:contain}
+@media(max-width:1000px){.process-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.hero h1{font-size:clamp(2.8rem,10.5vw,5rem)}.hero-art .portrait{aspect-ratio:864/790}.featured-project .preview-content{aspect-ratio:16/10;flex:auto}.milestone-feature{grid-template-columns:1fr}.milestone-feature .photo-open{aspect-ratio:1120/1331}.milestone-card .photo-open{aspect-ratio:4/4.5;height:auto}.team-card .photo-open{aspect-ratio:3/2}.process{margin-top:40px;padding-top:30px}.process-steps{grid-template-columns:1fr;gap:10px}.process-steps li{padding:18px 16px}.career-mark{padding:4px}.ribbon-group{min-width:max-content;gap:28px;padding-inline:14px}}
+@media(prefers-reduced-motion:reduce){.ribbon-track{animation:none;width:100%;will-change:auto}.ribbon-group{white-space:normal;flex-wrap:wrap;min-width:0;width:100%;padding:0 14px;gap:8px 16px}.ribbon-group[aria-hidden="true"]{display:none}.service-grid article:hover,.service-grid article:hover .service-icon,.project-preview:hover img{transform:none}}
