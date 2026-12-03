@@ -84,8 +84,11 @@
 @media(max-width:760px){.milestone-grid{grid-template-columns:1fr}.team-card{grid-column:auto;display:block}.milestone-feature .photo-open{aspect-ratio:1200/975}.team-card .photo-open{aspect-ratio:1200/781}}
 
 /* Career logos: centered artwork in a consistent, softly tinted tile. */
-.career-entry .career-mark{position:relative;display:grid;place-items:center;align-self:start;justify-self:center;box-sizing:border-box;width:64px;height:64px;min-width:0;min-height:0;padding:0;overflow:hidden;background:#ead9df;border:1px solid #dcc4ce;border-radius:16px;isolation:isolate}
+.career-entry .career-mark{position:relative;display:grid;place-items:center;align-self:start;justify-self:center;box-sizing:border-box;width:64px;height:64px;min-width:0;min-height:0;padding:0;overflow:hidden;background:#f4ecef;border:1px solid #e7d8de;border-radius:16px;isolation:isolate}
 .career-entry .career-mark img{position:absolute;top:50%;left:50%;display:block;width:76%;height:76%;max-width:none;max-height:none;min-width:0;min-height:0;margin:0;padding:0;object-fit:contain;object-position:center center;transform:translate(-50%,-50%);mix-blend-mode:multiply}
 .career-entry .career-mark.logo-jf img{width:72%;height:72%;transform:translate(-50%,-50%)}
 .career-entry .career-mark img[hidden],.career-entry .career-mark span[hidden]{display:none}
 @media(max-width:760px){.career-entry .career-mark{width:43px;height:43px;border-radius:12px}.career-entry .career-mark img{width:76%;height:76%}.career-entry .career-mark.logo-jf img{width:72%;height:72%}}
+
+/* Optical alignment of the MRS artwork only. */
+.career-entry .career-mark.logo-mrs img{transform:translate(-47%,-50%)}
