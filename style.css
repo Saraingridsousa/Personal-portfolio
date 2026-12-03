@@ -65,3 +65,20 @@
 @media(max-width:1000px){.process-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){.hero h1{font-size:clamp(2.8rem,10.5vw,5rem)}.hero-art .portrait{aspect-ratio:864/790}.featured-project .preview-content{aspect-ratio:16/10;flex:auto}.milestone-feature{grid-template-columns:1fr}.milestone-feature .photo-open{aspect-ratio:1120/1331}.milestone-card .photo-open{aspect-ratio:4/4.5;height:auto}.team-card .photo-open{aspect-ratio:3/2}.process{margin-top:40px;padding-top:30px}.process-steps{grid-template-columns:1fr;gap:10px}.process-steps li{padding:18px 16px}.career-mark{padding:4px}.ribbon-group{min-width:max-content;gap:28px;padding-inline:14px}}
 @media(prefers-reduced-motion:reduce){.ribbon-track{animation:none;width:100%;will-change:auto}.ribbon-group{white-space:normal;flex-wrap:wrap;min-width:0;width:100%;padding:0 14px;gap:8px 16px}.ribbon-group[aria-hidden="true"]{display:none}.service-grid article:hover,.service-grid article:hover .service-icon,.project-preview:hover img{transform:none}}
+
+/* Match each actual image's proportions rather than forcing a universal crop. */
+.milestone-feature .photo-open{aspect-ratio:1200/975;align-self:stretch;min-height:0}
+.milestone-feature .photo-open img{object-position:center;object-fit:cover}
+.milestone-grid{grid-template-columns:repeat(3,minmax(0,1fr));align-items:start}
+.milestone-card .photo-open{aspect-ratio:3/4}
+.milestone-card .photo-open[href*="code-leadership"]{aspect-ratio:916/1200}
+.milestone-card .photo-open[href*="devops"]{aspect-ratio:908/1200}
+.milestone-card .photo-open[href*="meninas"]{aspect-ratio:864/946}
+.milestone-card .photo-open img{object-position:center}
+.team-card{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);align-items:center}
+.team-card .photo-open{aspect-ratio:1200/781}
+.team-card .photo-open img{object-fit:cover}
+.team-card>div{padding:clamp(22px,4vw,44px)}
+.career-mark img[hidden],.career-mark span[hidden]{display:none}
+@media(max-width:1000px) and (min-width:761px){.milestone-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.team-card{grid-column:auto;display:block}.team-card .photo-open{aspect-ratio:1200/781}}
+@media(max-width:760px){.milestone-grid{grid-template-columns:1fr}.team-card{grid-column:auto;display:block}.milestone-feature .photo-open{aspect-ratio:1200/975}.team-card .photo-open{aspect-ratio:1200/781}}
