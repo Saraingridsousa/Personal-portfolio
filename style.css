@@ -83,9 +83,9 @@
 @media(max-width:1000px) and (min-width:761px){.milestone-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.team-card{grid-column:auto;display:block}.team-card .photo-open{aspect-ratio:1200/781}}
 @media(max-width:760px){.milestone-grid{grid-template-columns:1fr}.team-card{grid-column:auto;display:block}.milestone-feature .photo-open{aspect-ratio:1200/975}.team-card .photo-open{aspect-ratio:1200/781}}
 
-/* Career logos: warm neutral tiles and centered, proportional artwork. */
-.career-mark{display:flex;align-items:center;justify-content:center;background:#efe8df;border-color:#e0d4c8;padding:7px}
-.career-mark img{display:block;flex:none;width:100%;height:100%;min-width:0;min-height:0;object-fit:contain;object-position:50% 50%;mix-blend-mode:multiply}
-.career-mark.logo-jf img{width:82%;height:82%;object-position:center center;transform:none;margin:0}
-.career-mark img[hidden],.career-mark span[hidden]{display:none}
-@media(max-width:760px){.career-mark{padding:4px}}
+/* Career logos: centered artwork in a consistent, softly tinted tile. */
+.career-entry .career-mark{position:relative;display:grid;place-items:center;align-self:start;justify-self:center;box-sizing:border-box;width:64px;height:64px;min-width:0;min-height:0;padding:0;overflow:hidden;background:#ead9df;border:1px solid #dcc4ce;border-radius:16px;isolation:isolate}
+.career-entry .career-mark img{position:absolute;top:50%;left:50%;display:block;width:76%;height:76%;max-width:none;max-height:none;min-width:0;min-height:0;margin:0;padding:0;object-fit:contain;object-position:center center;transform:translate(-50%,-50%);mix-blend-mode:multiply}
+.career-entry .career-mark.logo-jf img{width:72%;height:72%;transform:translate(-50%,-50%)}
+.career-entry .career-mark img[hidden],.career-entry .career-mark span[hidden]{display:none}
+@media(max-width:760px){.career-entry .career-mark{width:43px;height:43px;border-radius:12px}.career-entry .career-mark img{width:76%;height:76%}.career-entry .career-mark.logo-jf img{width:72%;height:72%}}
