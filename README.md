@@ -1,4 +1,4 @@
-# Sara Ingrid — personal portfolio (v0.3)
+# Sara Ingrid — personal portfolio (v0.4)
 
 Primeira versão funcional, estática e sem dependências de execução. Abra `index.html` em um navegador ou sirva a pasta usando `python -m http.server 8000`.
 
@@ -28,3 +28,6 @@ A prévia da barbearia foi copiada de `Barbershop-landing-page/evidence/preview-
 
 ## Versão 0.3
 Fotos reais, galeria e certificado; substituição das capas conceituais por capturas de interfaces e links de demonstração. A captura automática depende de execução bem-sucedida do workflow.
+
+## Versão 0.4
+Captura real do CareerMatch AI fornecida pela autora, otimizada em WebP e recortada para excluir a barra do navegador. Projeto em destaque, capturas estáticas leves, experiências profissionais individuais, registros de extensão e liderança com ampliação de fotos e seção independente de formação e conquistas. As datas e descrições profissionais permanecem sujeitas à conferência final da autora.
