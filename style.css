@@ -146,3 +146,12 @@
 /* Compact experience headings, scoped to this section. */
 #vivencias .milestone-copy h3{font-size:clamp(1.55rem,2.5vw,2.15rem);margin-bottom:12px}
 #vivencias .milestone-card h3{font-size:1.22rem}
+
+/* LinkedIn: clear, lightweight access points without crowding the navigation. */
+.hero-socials,.footer-socials{display:flex;align-items:center;flex-wrap:wrap;gap:12px 22px}
+.social-link{display:inline-flex;align-items:center;gap:7px}
+.social-link .linkedin-icon{flex:none;width:17px;height:17px}
+.career-social{display:flex;justify-content:center;margin-top:28px;text-align:center}
+.career-social .btn{white-space:normal;max-width:100%;gap:9px}
+.footer-socials{justify-content:flex-end}
+@media(max-width:480px){.career-social{margin-top:22px}.career-social .btn{font-size:.85rem;padding:12px 14px}.footer-socials{gap:10px 15px;justify-content:flex-start}}
