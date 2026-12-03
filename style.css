@@ -92,3 +92,6 @@
 
 /* Optical alignment of the MRS artwork only. */
 .career-entry .career-mark.logo-mrs img{transform:translate(-47%,-50%)}
+
+/* Hero portrait: tighter original-photo framing, excluding the tiled wall. */
+.hero-art .portrait img{transform:scale(1.46);transform-origin:top left;object-position:top left}
