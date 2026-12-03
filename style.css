@@ -129,11 +129,11 @@
 }
 
 /* Refined scale: quieter headline and a more compact experience gallery. */
-.hero .hero-copy h1{font-size:clamp(2.6rem,4.9vw,4.75rem);line-height:1.07;letter-spacing:-.06em}
+.hero .hero-copy h1{font-size:clamp(2.35rem,4.25vw,3.5rem);line-height:1.07;letter-spacing:-.06em}
 #vivencias .milestone-feature,#vivencias .milestone-grid{width:100%;max-width:1020px;margin-inline:auto}
 #vivencias .milestone-grid{gap:18px}
 #vivencias .milestone-card>div{padding:20px}
 #vivencias .milestone-copy{padding:clamp(24px,3vw,38px)}
 #vivencias .team-card>div{padding:clamp(24px,3vw,38px)}
-@media(max-width:760px){.hero .hero-copy h1{font-size:clamp(2.3rem,8.2vw,3.65rem);line-height:1.09}}
+@media(max-width:760px){.hero .hero-copy h1{font-size:clamp(2rem,7.8vw,3.5rem);line-height:1.09}}
 @media(max-width:640px){#vivencias .milestone-feature,#vivencias .milestone-grid{max-width:420px}#vivencias .milestone-copy,#vivencias .milestone-card>div,#vivencias .team-card>div{padding:20px}}
