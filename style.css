@@ -82,3 +82,10 @@
 .career-mark img[hidden],.career-mark span[hidden]{display:none}
 @media(max-width:1000px) and (min-width:761px){.milestone-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.team-card{grid-column:auto;display:block}.team-card .photo-open{aspect-ratio:1200/781}}
 @media(max-width:760px){.milestone-grid{grid-template-columns:1fr}.team-card{grid-column:auto;display:block}.milestone-feature .photo-open{aspect-ratio:1200/975}.team-card .photo-open{aspect-ratio:1200/781}}
+
+/* Career logos: warm neutral tiles and centered, proportional artwork. */
+.career-mark{display:flex;align-items:center;justify-content:center;background:#efe8df;border-color:#e0d4c8;padding:7px}
+.career-mark img{display:block;flex:none;width:100%;height:100%;min-width:0;min-height:0;object-fit:contain;object-position:50% 50%;mix-blend-mode:multiply}
+.career-mark.logo-jf img{width:82%;height:82%;object-position:center center;transform:none;margin:0}
+.career-mark img[hidden],.career-mark span[hidden]{display:none}
+@media(max-width:760px){.career-mark{padding:4px}}
