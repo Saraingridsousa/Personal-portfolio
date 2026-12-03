@@ -1,4 +1,4 @@
-# Sara Ingrid — personal portfolio (v0.1)
+# Sara Ingrid — personal portfolio (v0.3)
 
 Primeira versão funcional, estática e sem dependências de execução. Abra `index.html` em um navegador ou sirva a pasta usando `python -m http.server 8000`.
 
@@ -21,7 +21,10 @@ Esta versão usa HTML/CSS/JS para facilitar a revisão local sem instalação; u
 Em Settings > Pages, escolha Deploy from a branch, main, /(root) e Save. O site é estático e não precisa de build.
 
 ## Fotografias
-A divulgação das fotos foi autorizada pela proprietária. Os arquivos WebP otimizados precisam ser enviados à pasta `assets/` com seus nomes originais. Enquanto não forem enviados, o layout apresenta um marcador temporário. O certificado é exibido somente quando o arquivo estiver disponível.
+Nove fotografias e o certificado reais, autorizados pela proprietária, foram incluídos em `assets/` em formato WebP. Manter a autorização de terceiros e a revisão de informações visíveis antes de trocar os arquivos.
 
-## Versão 0.2
-Links de demonstrações e repositórios, ajustes de responsividade, visualização do certificado e preparação para Pages.
+## Capturas reais dos projetos
+A prévia da barbearia foi copiada de `Barbershop-landing-page/evidence/preview-desktop.png`. Finance Tracker e Hola Idiomas podem usar as capturas oficiais geradas na publicação de seus próprios repositórios. O workflow `Capture real project previews` captura as demais páginas públicas com Playwright, salva as imagens em `assets/projects/` e registra um commit quando há mudanças. Se uma captura estiver indisponível, o card mantém um link direto para a demonstração, sem uma imagem fictícia. Para atualizar as capturas, execute o workflow manualmente em Actions. Em publicação a partir de uma branch, commits feitos pelo GITHUB_TOKEN podem não disparar nova implantação do Pages; um push posterior normal ou a publicação configurada via Actions pode ser necessário.
+
+## Versão 0.3
+Fotos reais, galeria e certificado; substituição das capas conceituais por capturas de interfaces e links de demonstração. A captura automática depende de execução bem-sucedida do workflow.
