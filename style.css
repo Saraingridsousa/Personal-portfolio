@@ -172,3 +172,8 @@
 .catalog-empty{padding:24px;border:1px solid var(--line);border-radius:14px;background:var(--white)}
 .navlinks [aria-current="page"]{color:var(--wine);text-decoration:underline;text-underline-offset:5px}
 @media(max-width:540px){.catalog-search,.catalog-search input{width:100%}.catalog-tools{margin-top:22px}.catalog-intro .textlink{margin-bottom:20px}}
+
+/* Espaço e contexto visíveis enquanto as fotos decodificam. */
+.portrait{background:#e2bdcc url('data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAAAQBQCdASoYABYAPuVqq1EpJiOiqAgBIByJZQC3uBEx9teQfcmnfZ8fimy8YEQ6re2AAOJs5ytVp5ACWdt/3xzk2bDZodxO8f32gq/ZuY2S3pEOCYGUe1jdmNM66m2ZtAVL7YxneMR90yUqTZQ62poJi2fgAA==') 48% 48%/cover no-repeat}
+.preview-content{background:linear-gradient(155deg,#f3e7ec,#fffdf9 68%)}
+.catalog-intro,.catalog .section-head,#projetos .section-head{opacity:1;transform:none}
